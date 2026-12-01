@@ -1,3 +1,4 @@
+PDF Copy: [Link](https://docs.google.com/document/d/16m3mHLB74-UJ8TDRo-O1shqeL0H6ILnskRDUjoz05B4/edit?usp=sharing)
 ## 1: Ethical Business Plan 
 
 ### 1.A. Company Name 
